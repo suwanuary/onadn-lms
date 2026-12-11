@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONADN · LMS Website Design Collection 2026</title>
+<meta name="description" content="직업훈련기관용 LMS 홈페이지 디자인 템플릿 2종 쇼케이스 (시연용)">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
+<script>
+  document.documentElement.classList.add('js');
+  // 스크립트가 끝까지 실행되지 않으면 숨김 상태를 해제해 모든 콘텐츠를 보여줍니다.
+  setTimeout(function(){ if(!window.__scReady) document.documentElement.classList.remove('js'); }, 2500);
+</script>
+<style>
+:root{
+  --bg:#F7F7F5; --paper:#FFFFFF; --ink:#151515; --ink-2:#3A3A3A; --mute:#727272; --faint:#A3A3A0;
+  --line:#E3E2DE; --line-2:#D2D1CC; --accent:#E2532D;
+  --en:"Inter","Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --kr:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --pad:clamp(20px,4vw,56px); --max:1440px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--kr);font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.en{font-family:var(--en)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:100}
+.skip:focus{left:8px}
+
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:50;background:rgba(247,247,245,.88);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.hd.on{border-bottom-color:var(--line)}
+.hd .wrap{height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-family:var(--en);font-weight:600;font-size:17px;letter-spacing:.16em}
+.nav{display:flex;gap:32px;font-family:var(--en);font-size:13px;color:var(--ink-2)}
+.nav a{position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.hd-tag{font-family:var(--en);font-size:11px;letter-spacing:.14em;color:var(--mute)}
+
+/* ---------- common section ---------- */
+section{padding:clamp(72px,9vw,128px) 0 0}
+.lab{display:flex;align-items:center;gap:10px;font-family:var(--en);font-size:12px;font-weight:500;letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
+.lab b{color:var(--ink);font-weight:600}
+.lab::before{content:"";width:6px;height:6px;background:var(--accent);border-radius:50%}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:24px 64px;align-items:end;padding-bottom:clamp(32px,4vw,52px);border-bottom:1px solid var(--line);margin-bottom:clamp(28px,3.6vw,48px)}
+.sh h2{margin-top:18px;font-size:clamp(26px,2.9vw,42px);line-height:1.28;font-weight:650;letter-spacing:-.035em}
+.sh > p{font-size:16px;color:var(--mute);max-width:520px;justify-self:end}
+.sub-h{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
+.sub-h .no{font-family:var(--en);font-size:12px;color:var(--faint);letter-spacing:.08em}
+.sub-h h3{font-family:var(--en);font-size:20px;font-weight:600;letter-spacing:-.02em}
+.sub-h span.kr{font-size:15px;color:var(--mute)}
+
+/* ---------- frames ---------- */
+.frame{background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.frame .bar{height:34px;display:flex;align-items:center;gap:6px;padding:0 14px;border-bottom:1px solid var(--line);background:#FBFBFA}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:#DCDBD7}
+.frame .bar em{margin-left:12px;font-style:normal;font-family:var(--en);font-size:11px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot{position:relative;overflow:hidden;background:#EDECE8}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .9s var(--ease)}
+.cap{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:14px;color:var(--ink-2)}
+.cap small{font-family:var(--en);font-size:11px;letter-spacing:.08em;color:var(--faint);white-space:nowrap}
+
+/* ---------- 01 intro ---------- */
+.intro{padding-top:clamp(56px,8vw,112px)}
+.intro-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 72px;align-items:end}
+.intro h1{margin-top:28px;font-family:var(--en);font-size:clamp(38px,5.3vw,76px);line-height:1.06;font-weight:500;letter-spacing:-.045em}
+.intro h1 span{color:var(--faint)}
+.intro .kr-t{margin-top:26px;font-size:clamp(18px,1.6vw,22px);font-weight:600;letter-spacing:-.02em}
+.intro .desc{margin-top:10px;font-size:16px;color:var(--mute);max-width:560px}
+.meta{list-style:none;border-top:1px solid var(--ink)}
+.meta li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+.meta li span{font-family:var(--en);font-size:11px;letter-spacing:.12em;color:var(--mute);padding-top:3px}
+.meta a{display:inline-flex;gap:6px;align-items:center}
+.meta a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- 02 templates ---------- */
+.tpl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.6vw,40px)}
+.tpl .frame{display:block}
+.tpl .shot{aspect-ratio:16/10}
+.tpl .frame:hover .shot img{transform:scale(1.03)}
+.tpl-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:28px}
+.tpl-head .t{font-family:var(--en);font-size:12px;letter-spacing:.14em;color:var(--mute)}
+.tpl-head h3{margin-top:6px;font-family:var(--en);font-size:clamp(26px,2.4vw,34px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.tpl-head .cat{margin-top:8px;font-size:15px;font-weight:600}
+.kw{font-family:var(--en);font-size:12px;letter-spacing:.06em;color:var(--mute);text-align:right;line-height:1.9;padding-top:4px}
+.kw span{display:block}
+.tpl p.in{margin-top:18px;font-size:15px;color:var(--ink-2);max-width:560px}
+.feat{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-top:22px;border-top:1px solid var(--line)}
+.feat li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+.feat li b{font-family:var(--en);font-weight:500;font-size:11px;color:var(--faint);padding-top:3px}
+.live{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;margin-top:26px;min-width:280px;padding:16px 20px 16px 22px;background:var(--ink);color:#fff;border-radius:3px;transition:background .25s}
+.live:hover{background:#000}
+.live .l1{display:block;font-family:var(--en);font-size:13px;font-weight:600;letter-spacing:.1em}
+.live .l2{display:block;margin-top:2px;font-size:13px;color:rgba(255,255,255,.62)}
+.arw{display:inline-block;transition:transform .25s var(--ease)}
+a:hover .arw,.frame:hover + .x .arw{transform:translate(3px,-3px)}
+.demo-note{margin-top:28px;font-size:13px;color:var(--faint)}
+
+/* ---------- 03 research ---------- */
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+.nums div{padding:22px 0 28px;border-right:1px solid var(--line);padding-left:24px}
+.nums div:first-child{padding-left:0}
+.nums div:last-child{border-right:0}
+.nums strong{display:block;font-family:var(--en);font-size:clamp(52px,6vw,88px);font-weight:300;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:14px;font-size:15px;color:var(--ink-2)}
+.res-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);margin-top:clamp(40px,5vw,64px)}
+.mini-h{font-family:var(--en);font-size:12px;letter-spacing:.12em;color:var(--mute);margin-bottom:18px;text-transform:uppercase}
+.bars{list-style:none}
+.bars li{display:grid;grid-template-columns:76px minmax(0,1fr) 44px;align-items:center;gap:14px;padding:9px 0;font-size:14px}
+.bars .tr{height:8px;background:#ECEBE7;position:relative;overflow:hidden}
+.bars .tr i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(var(--v))}
+.bars li:first-child .tr i{background:var(--accent)}
+.bars em{font-style:normal;font-family:var(--en);font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+details.more{margin-top:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details.more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;padding:14px 0;font-size:14px;color:var(--ink-2)}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"+";font-family:var(--en);font-size:18px;line-height:1;transition:transform .25s}
+details.more[open] summary::after{transform:rotate(45deg)}
+.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 20px;padding:4px 0 18px;list-style:none}
+.subs li{display:flex;justify-content:space-between;font-size:14px;color:var(--ink-2);border-bottom:1px dashed var(--line);padding:6px 0}
+.subs li em{font-style:normal;font-family:var(--en);color:var(--mute);font-size:13px}
+.map{border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:clamp(20px,2.4vw,32px)}
+.gnb{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--ink);border-radius:2px}
+.gnb span{padding:13px 4px;text-align:center;font-size:14px;font-weight:600;border-right:1px solid var(--line)}
+.gnb span:last-child{border-right:0}
+.flow{display:flex;align-items:center;gap:10px;margin:18px 0;font-family:var(--en);font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.flow::before,.flow::after{content:"";flex:1;height:1px;background:var(--line)}
+.quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none}
+.quick li{border:1px solid var(--line);border-radius:2px;padding:12px 10px;font-size:13px;text-align:center;color:var(--ink-2);background:#FBFBFA}
+.map p{margin-top:18px;font-size:14px;color:var(--mute)}
+.src{margin-top:28px;font-size:12px;color:var(--faint)}
+
+/* ---------- 04 customization ---------- */
+.cust{display:grid;gap:clamp(56px,7vw,96px)}
+.color-grid{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(24px,4vw,64px);align-items:start}
+.color-grid p{font-size:15px;color:var(--ink-2)}
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.sw button{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:3px;background:var(--paper);text-align:left;font-family:var(--en);font-size:13px;transition:border-color .2s}
+.sw button:hover{border-color:var(--line-2)}
+.sw button[aria-pressed="true"]{border-color:var(--ink)}
+.sw i{width:18px;height:18px;border-radius:50%;flex:none}
+.sw small{margin-left:auto;color:var(--faint);font-size:11px}
+.color-stage .shot{aspect-ratio:16/10}
+.color-stage .shot img{position:absolute;inset:0;transition:opacity .45s var(--ease)}
+.js .color-stage .shot img:not(.cur){opacity:0}
+.note{margin-top:14px;font-size:12px;color:var(--faint)}
+.lay-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.lay .shot{aspect-ratio:4/3}
+.lay h4{margin-top:16px;font-size:16px;font-weight:650;letter-spacing:-.02em}
+.lay h4 .en{font-size:12px;font-weight:500;color:var(--faint);letter-spacing:.08em;margin-left:8px}
+.lay p{margin-top:6px;font-size:14px;color:var(--mute)}
+.mod-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:28px}
+.mod-n{display:flex;gap:36px}
+.mod-n div strong{display:block;font-family:var(--en);font-size:clamp(40px,4vw,56px);font-weight:300;letter-spacing:-.04em;line-height:1}
+.mod-n div span{display:block;margin-top:8px;font-size:13px;color:var(--mute)}
+.mod-top p{font-size:14px;color:var(--mute);max-width:620px;justify-self:end}
+.mod-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px) clamp(16px,2vw,28px)}
+.mod .shot{aspect-ratio:16/10}
+.mod a:hover .shot img{transform:scale(1.03)}
+.tags{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);list-style:none;font-size:13px;color:var(--faint)}
+.tags li.on{color:var(--ink)}
+.tags li.on::before{content:"● ";color:var(--accent);font-size:9px;vertical-align:2px}
+
+/* ---------- 05 experience ---------- */
+.exp-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.ex{grid-column:span 4}
+.ex.w12{grid-column:1/-1}.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}.ex.w7{grid-column:span 7}.ex.w5{grid-column:span 5}
+.ex .shot{aspect-ratio:4/3}
+.ex.w7 .shot,.ex.w5 .shot{aspect-ratio:16/10}
+.ex a.go:hover .shot img{transform:scale(1.03)}
+.ex .shot.contain{background:#F3F2EE}
+.ex .shot.contain img{object-fit:contain;object-position:center}
+.ex h4{display:flex;align-items:baseline;gap:10px;margin-top:16px;font-family:var(--en);font-size:16px;font-weight:600;letter-spacing:-.01em}
+.ex h4 b{font-weight:500;font-size:11px;color:var(--faint);letter-spacing:.08em}
+.ex p{margin-top:6px;font-size:14px;color:var(--mute)}
+.ex .lk{display:inline-flex;gap:6px;margin-top:10px;font-family:var(--en);font-size:12px;font-weight:500;letter-spacing:.06em;border-bottom:1px solid var(--line-2);padding-bottom:2px}
+.ex .lk:hover{border-color:var(--ink)}
+.vid{position:relative;aspect-ratio:16/9;background:#111;overflow:hidden;border-radius:6px}
+.vid video,.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid button{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;background:rgba(255,255,255,.94);color:var(--ink);border-radius:2px;font-family:var(--en);font-size:12px;font-weight:600;letter-spacing:.08em;transition:background .2s}
+.vid button:hover{background:#fff}
+.vid button svg{width:14px;height:14px}
+.vid .tg{position:absolute;top:14px;left:16px;padding:5px 9px;background:rgba(17,17,17,.62);border-radius:2px;font-family:var(--en);font-size:11px;letter-spacing:.12em;color:#fff}
+html:not(.js) .no-js-hide{display:none}
+.exp-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:clamp(36px,4vw,56px);padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.exp-cta p{font-size:15px;color:var(--ink-2)}
+.exp-cta div{display:flex;gap:10px;flex-wrap:wrap}
+.btn-o{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid var(--ink);border-radius:3px;font-family:var(--en);font-size:12px;font-weight:600;letter-spacing:.08em;transition:background .25s,color .25s}
+.btn-o:hover{background:var(--ink);color:#fff}
+
+/* ---------- 06 responsive ---------- */
+.rtabs{display:flex;gap:4px;margin-bottom:24px}
+.rtabs button{padding:10px 18px;border:1px solid var(--line);border-radius:3px;font-family:var(--en);font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--mute);background:var(--paper);transition:all .2s}
+.rtabs button[aria-selected="true"]{border-color:var(--ink);color:var(--ink)}
+.rtabs{display:none}
+.js .rtabs{display:flex}
+.rset{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(16px,2.2vw,32px);align-items:end}
+.rset + .rset{margin-top:48px}
+.js .rset + .rset{margin-top:0}
+.js .rset[hidden]{display:none}
+.rset .pc .shot{aspect-ratio:16/10}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.phone{border:1px solid var(--line-2);border-radius:18px;padding:5px;background:var(--paper)}
+.phone img{border-radius:13px;width:100%;aspect-ratio:390/844;object-fit:cover}
+.rset .cap{margin-top:10px;font-size:13px}
+.checks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px;margin-top:clamp(36px,4vw,56px);list-style:none;border-top:1px solid var(--line)}
+.checks li{padding:16px 0;font-size:14px;color:var(--ink-2)}
+.checks li b{display:block;font-family:var(--en);font-weight:500;font-size:11px;color:var(--faint);letter-spacing:.08em;margin-bottom:6px}
+
+/* ---------- 07 footer ---------- */
+footer{margin-top:clamp(88px,10vw,144px);border-top:1px solid var(--ink);padding:44px 0 40px}
+.ft{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:start}
+.ft .logo{font-size:22px}
+.ft ul{list-style:none;margin-top:16px;font-family:var(--en);font-size:12px;letter-spacing:.12em;color:var(--mute);line-height:2}
+.ft-links{display:flex;flex-direction:column;gap:10px;font-family:var(--en);font-size:13px;text-align:right}
+.ft-links a{display:inline-flex;gap:8px;justify-content:flex-end}
+.ft-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.disc{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);max-width:880px}
+
+/* ---------- motion ---------- */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .bars .tr i{transform:scaleX(0);transition:transform 1s var(--ease);transition-delay:var(--d,0s)}
+.js .bars.in .tr i{transform:scaleX(var(--v))}
+
+/* ---------- responsive ---------- */
+@media (max-width:1023px){
+  .nav{gap:20px}
+  .hd-tag{display:none}
+  .intro-grid,.sh,.color-grid,.res-grid,.mod-top{grid-template-columns:1fr}
+  .sh > p,.mod-top p{justify-self:start}
+  .tpl-grid{gap:48px 20px}
+  .tpl-head{flex-direction:column}
+  .kw{text-align:left;padding-top:0}
+  .kw span{display:inline}
+  .kw span + span::before{content:" · "}
+  .feat{grid-template-columns:1fr}
+  .mod-grid,.lay-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ex,.ex.w7,.ex.w5{grid-column:span 6}
+  .rset{grid-template-columns:1fr}
+  .phones{max-width:520px}
+  .checks{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:767px){
+  .nav{gap:16px;font-size:12px}
+  .logo{font-size:15px}
+  .tpl-grid{grid-template-columns:1fr}
+  .live{width:100%;min-width:0}
+  .nums div{padding-left:14px}
+  .nums strong{font-size:44px}
+  .nums span{font-size:13px}
+  .subs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quick{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gnb{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gnb span:nth-child(3){border-right:0}
+  .gnb span:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .lay-grid{grid-template-columns:1fr}
+  .mod-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .mod .cap{flex-direction:column;gap:2px;font-size:13px}
+  .ex,.ex.w7,.ex.w5{grid-column:1/-1}
+  .vids{grid-template-columns:1fr}
+  .sw{grid-template-columns:1fr 1fr}
+  .checks{grid-template-columns:1fr 1fr}
+  .ft{grid-template-columns:1fr}
+  .ft-links{text-align:left}
+  .ft-links a{justify-content:flex-start}
+  .meta li{grid-template-columns:96px 1fr}
+}
+@media (max-width:420px){
+  .nav a:nth-child(2){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv,.js .rv.in{opacity:1;transform:none;transition:none}
+  .js .bars .tr i{transform:scaleX(var(--v));transition:none}
+  .shot img,.arw,.color-stage .shot img{transition:none}
+  .tpl .frame:hover .shot img,.mod a:hover .shot img,.ex a.go:hover .shot img{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#templates">본문 바로가기</a>
+
+<header class="hd" id="top">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="ONADN 맨 위로">ONADN</a>
+    <nav class="nav" aria-label="섹션 이동">
+      <a href="#templates">Templates</a>
+      <a href="#research">Research</a>
+      <a href="#features">Features</a>
+    </nav>
+    <span class="hd-tag">DESIGN SHOWCASE 2026</span>
+  </div>
+</header>
+
+<main>
+<!-- 01 INTRODUCTION -->
+<section class="intro" aria-labelledby="t-intro">
+  <div class="wrap intro-grid">
+    <div>
+      <p class="lab rv"><b>01</b> LMS Website Design Collection</p>
+      <h1 id="t-intro" class="rv" style="--d:.08s">A new standard for<br><span>education websites.</span></h1>
+      <p class="kr-t rv" style="--d:.16s">직업훈련기관 홈페이지의 새로운 디자인 기준</p>
+      <p class="desc rv" style="--d:.22s">건축 전문 교육기관의 브랜드 정체성과 교육 정보 전달을 고려한 프리미엄 홈페이지 디자인 템플릿 2종을 제안합니다.</p>
+    </div>
+    <ul class="meta rv" style="--d:.28s">
+      <li><span>TEMPLATES</span><div><a href="./theme-A-studio-final.html" target="_blank" rel="noopener">A — STUDIO <i class="arw">↗</i></a> · <a href="./theme-B-light-final.html" target="_blank" rel="noopener">B — LIGHT <i class="arw">↗</i></a></div></li>
+      <li><span>FIELD</span><div>건축·인테리어 직업훈련기관</div></li>
+      <li><span>RESEARCH</span><div>직업훈련기관 홈페이지 146곳 구조 분석</div></li>
+      <li><span>DEVICES</span><div>PC · 태블릿 · 모바일 반응형</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 02 TEMPLATE COLLECTION -->
+<section id="templates" aria-labelledby="t-tpl">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <p class="lab rv"><b>02</b> Template Collection</p>
+        <h2 id="t-tpl" class="rv" style="--d:.08s">서로 다른 두 가지 디자인 경험</h2>
+      </div>
+      <p class="rv" style="--d:.14s">기관의 브랜드 방향과 교육 콘텐츠의 특성에 따라 선택할 수 있는 홈페이지 디자인을 제안합니다.</p>
+    </div>
+
+    <div class="tpl-grid">
+      <article class="tpl rv">
+        <a class="frame" href="./theme-A-studio-final.html" target="_blank" rel="noopener" aria-label="Template A STUDIO 홈페이지 새 탭에서 열기">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>theme-A-studio-final.html</em></div>
+          <div class="shot"><img src="./assets/showcase/preview-A.png" width="2160" height="1350" alt="Template A STUDIO 메인 첫 화면 — 다크 톤의 건축 공간 영상 위에 '도면에서 현장까지' 타이틀"></div>
+        </a>
+        <div class="tpl-head">
+          <div>
+            <p class="t">TEMPLATE A</p>
+            <h3>STUDIO</h3>
+            <p class="cat">프리미엄 브랜드 몰입형</p>
+          </div>
+          <p class="kw"><span>Cinematic</span><span>Editorial</span><span>Architectural</span></p>
+        </div>
+        <p class="in">건축적 구조와 절제된 타이포그래피, 몰입형 영상으로 교육기관의 전문성과 브랜드 정체성을 강조한 디자인입니다.</p>
+        <ul class="feat">
+          <li><b>01</b>전체 화면형 시네마틱 메인 영상</li>
+          <li><b>02</b>건축적 그리드와 에디토리얼 레이아웃</li>
+          <li><b>03</b>절제된 다크 컬러 및 포인트 컬러</li>
+          <li><b>04</b>영문 타이포그래피와 스크롤 인터랙션</li>
+        </ul>
+        <a class="live" href="./theme-A-studio-final.html" target="_blank" rel="noopener">
+          <span><span class="l1">LIVE PREVIEW</span><span class="l2">홈페이지 체험하기</span></span><span class="arw" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+      <article class="tpl rv" style="--d:.12s">
+        <a class="frame" href="./theme-B-light-final.html" target="_blank" rel="noopener" aria-label="Template B LIGHT 홈페이지 새 탭에서 열기">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>theme-B-light-final.html</em></div>
+          <div class="shot"><img src="./assets/showcase/preview-B.png" width="2160" height="1350" alt="Template B LIGHT 메인 첫 화면 — 밝은 배경의 '공간을 짓는 가장 밝은 시작' 타이틀과 영상 카드"></div>
+        </a>
+        <div class="tpl-head">
+          <div>
+            <p class="t">TEMPLATE B</p>
+            <h3>LIGHT</h3>
+            <p class="cat">인터랙티브 아카데미형</p>
+          </div>
+          <p class="kw"><span>Modern</span><span>Interactive</span><span>Accessible</span></p>
+        </div>
+        <p class="in">밝고 현대적인 디자인과 유연한 카드 레이아웃, 몰입형 스크롤 인터랙션으로 교육과정과 기관 정보를 전달하는 디자인입니다.</p>
+        <ul class="feat">
+          <li><b>01</b>스크롤 기반 메인 영상 확대 및 축소</li>
+          <li><b>02</b>현대적인 벤토 그리드 레이아웃</li>
+          <li><b>03</b>교육과정 중심의 카드형 UI</li>
+          <li><b>04</b>부드러운 콘텐츠 등장 및 인터랙션</li>
+        </ul>
+        <a class="live" href="./theme-B-light-final.html" target="_blank" rel="noopener">
+          <span><span class="l1">LIVE PREVIEW</span><span class="l2">홈페이지 체험하기</span></span><span class="arw" aria-hidden="true">↗</span>
+        </a>
+      </article>
+    </div>
+    <p class="demo-note">두 홈페이지는 새 탭에서 실제 화면 크기로 열립니다. 기관명·연락처·성과 수치·후기는 모두 시연용 예시입니다.</p>
+  </div>
+</section>
+
+<!-- 03 RESEARCH & STRUCTURE -->
+<section id="research" aria-labelledby="t-res">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <p class="lab rv"><b>03</b> Research &amp; Structure</p>
+        <h2 id="t-res" class="rv" style="--d:.08s">실제 교육기관의 구조를<br>기반으로 설계했습니다</h2>
+      </div>
+      <p class="rv" style="--d:.14s">직업훈련기관에서 공통적으로 쓰이는 메뉴와 콘텐츠 구조를 분석해 두 템플릿의 정보 구조를 설계했습니다.</p>
+    </div>
+
+    <div class="nums">
+      <div class="rv"><strong data-count="146">146</strong><span>직업훈련기관 홈페이지 분석</span></div>
+      <div class="rv" style="--d:.1s"><strong data-count="6" data-pad="2">06</strong><span>공통 상위 메뉴</span></div>
+      <div class="rv" style="--d:.2s"><strong data-count="38">38</strong><span>공용 섹션 배치 디자인</span></div>
+    </div>
+
+    <div class="res-grid">
+      <div class="rv">
+        <p class="mini-h">상위 메뉴 등장 비율</p>
+        <ul class="bars" aria-label="상위 메뉴 등장 비율">
+          <li><span>기관소개</span><span class="tr"><i style="--v:.95"></i></span><em>95%</em></li>
+          <li><span>커뮤니티</span><span class="tr"><i style="--v:.94;--d:.06s"></i></span><em>94%</em></li>
+          <li><span>취업정보</span><span class="tr"><i style="--v:.89;--d:.12s"></i></span><em>89%</em></li>
+          <li><span>모집과정</span><span class="tr"><i style="--v:.83;--d:.18s"></i></span><em>83%</em></li>
+          <li><span>교육과정</span><span class="tr"><i style="--v:.75;--d:.24s"></i></span><em>75%</em></li>
+          <li><span>입학상담</span><span class="tr"><i style="--v:.73;--d:.30s"></i></span><em>73%</em></li>
+        </ul>
+        <details class="more">
+          <summary>하위 메뉴 등장 비율 보기</summary>
+          <ul class="subs">
+            <li>인사말<em>100%</em></li><li>공지사항<em>96%</em></li><li>시설안내<em>96%</em></li>
+            <li>연혁<em>92%</em></li><li>오시는 길<em>92%</em></li><li>구인정보<em>92%</em></li>
+            <li>갤러리<em>92%</em></li><li>FAQ<em>82%</em></li><li>온라인 접수<em>76%</em></li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="rv" style="--d:.1s">
+        <p class="mini-h">디자인 적용 결과</p>
+        <div class="map">
+          <p class="mini-h" style="margin-bottom:10px">공통 상위 메뉴 6종</p>
+          <div class="gnb"><span>기관소개</span><span>모집과정</span><span>교육과정</span><span>입학상담</span><span>취업정보</span><span>커뮤니티</span></div>
+          <div class="flow">QUICK MENU</div>
+          <ul class="quick">
+            <li>모집과정</li><li>온라인 접수</li><li>접수 확인</li><li>국비지원</li>
+            <li>구인정보</li><li>갤러리</li><li>카카오톡 상담</li><li>오시는 길</li>
+          </ul>
+          <p>등장 비율이 높은 메뉴를 상단 메뉴로, 방문 빈도가 높은 하위 메뉴를 빠른 메뉴로 배치해 A·B 두 템플릿에 동일하게 적용했습니다.</p>
+        </div>
+      </div>
+    </div>
+    <p class="src">출처: 온애드엔 내부 직업훈련기관 홈페이지 디자인 구조 조사, 146개 기관 기준</p>
+  </div>
+</section>
+
+<!-- 04 CUSTOMIZATION -->
+<section id="features" aria-labelledby="t-cus">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <p class="lab rv"><b>04</b> Customization</p>
+        <h2 id="t-cus" class="rv" style="--d:.08s">기관에 맞춰 유연하게<br>구성되는 디자인</h2>
+      </div>
+      <p class="rv" style="--d:.14s">하나의 고정된 시안이 아니라, 기관의 브랜드 컬러와 교육과정 규모, 홍보 목적에 맞춰 구성할 수 있도록 설계했습니다.</p>
+    </div>
+
+    <div class="cust">
+      <!-- Theme color -->
+      <div class="color-grid">
+        <div class="rv">
+          <div class="sub-h"><span class="no">01</span><h3>Theme Color</h3></div>
+          <p>B 화이트형은 포인트 컬러가 하나의 컬러 값으로 관리되어, 기관의 브랜드 컬러에 맞춰 버튼·강조 문구·배지 색상을 한 번에 바꿀 수 있습니다.</p>
+          <div class="sw" role="group" aria-label="포인트 컬러 선택">
+            <button type="button" data-c="blue" aria-pressed="true"><i style="background:#2B6BF3"></i>Blue<small>기본</small></button>
+            <button type="button" data-c="green" aria-pressed="false"><i style="background:#0E9F6E"></i>Green</button>
+            <button type="button" data-c="orange" aria-pressed="false"><i style="background:#E8602C"></i>Orange</button>
+            <button type="button" data-c="purple" aria-pressed="false"><i style="background:#7B4DFF"></i>Purple</button>
+          </div>
+        </div>
+        <div class="color-stage rv" style="--d:.1s">
+          <div class="frame">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>theme-B-light-final.html</em></div>
+            <div class="shot">
+              <img class="cur" data-c="blue" src="./assets/showcase/color-blue.jpg" width="1440" height="900" alt="B 화이트형 첫 화면 — 블루 포인트 컬러" loading="lazy" decoding="async">
+              <img data-c="green" src="./assets/showcase/color-green.jpg" width="1440" height="900" alt="B 화이트형 첫 화면 — 그린 포인트 컬러" loading="lazy" decoding="async">
+              <img data-c="orange" src="./assets/showcase/color-orange.jpg" width="1440" height="900" alt="B 화이트형 첫 화면 — 오렌지 포인트 컬러" loading="lazy" decoding="async">
+              <img data-c="purple" src="./assets/showcase/color-purple.jpg" width="1440" height="900" alt="B 화이트형 첫 화면 — 퍼플 포인트 컬러" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <p class="note">실제 B 화이트형 HTML에서 포인트 컬러 값만 바꿔 렌더링한 화면입니다. 배포된 홈페이지에는 기본 컬러(블루)가 적용되어 있습니다.</p>
+        </div>
+      </div>
+
+      <!-- Course layout -->
+      <div>
+        <div class="sub-h rv"><span class="no">02</span><h3>Flexible Course Layout</h3><span class="kr">운영 과정 수에 맞춘 레이아웃</span></div>
+        <div class="lay-grid">
+          <figure class="lay rv">
+            <div class="frame"><div class="shot"><img src="./assets/showcase/course-cards.jpg" width="1440" height="1040" alt="대표 과정 2개를 대형 이미지 카드로 보여주는 교육과정 섹션 시안" loading="lazy" decoding="async"></div></div>
+            <h4>대형 이미지 카드형<span class="en">FEW COURSES</span></h4>
+            <p>대표 과정이 2~3개인 기관에서 과정 하나하나를 크게 강조할 때 적합합니다.</p>
+          </figure>
+          <figure class="lay rv" style="--d:.1s">
+            <div class="frame"><div class="shot"><img src="./assets/showcase/course-grid.jpg" width="1440" height="940" alt="여러 과정을 일정한 카드 그리드로 나열한 교육과정 섹션 시안" loading="lazy" decoding="async"></div></div>
+            <h4>카드 그리드형<span class="en">MANY COURSES</span></h4>
+            <p>운영 과정이 많은 기관에서 분야별로 한눈에 비교하고 탐색하게 할 때 적합합니다.</p>
+          </figure>
+          <figure class="lay rv" style="--d:.2s">
+            <div class="frame"><div class="shot"><img src="./assets/showcase/course-list.jpg" width="1440" height="899" alt="개강일·시간·지원 정보를 행으로 정리한 A 스튜디오형 과정 리스트" loading="lazy" decoding="async"></div></div>
+            <h4>일정 중심 리스트형<span class="en">SCHEDULE LIST</span></h4>
+            <p>개강일·교육시간·지원 여부 등 일정 정보를 빠르게 비교해야 할 때 적합합니다.</p>
+          </figure>
+        </div>
+        <p class="note">대형 카드형·카드 그리드형은 공용 섹션 시안, 리스트형은 A 스튜디오형 홈페이지에 구현된 화면입니다.</p>
+      </div>
+
+      <!-- Modular sections -->
+      <div>
+        <div class="sub-h rv"><span class="no">03</span><h3>Modular Sections</h3><span class="kr">목적에 맞춰 조합하는 공용 섹션</span></div>
+        <div class="mod-top rv">
+          <div class="mod-n">
+            <div><strong>38</strong><span>공용 섹션 배치 설계</span></div>
+            <div><strong>02</strong><span>메인 페이지 구현 (A·B)</span></div>
+          </div>
+          <p>메인 비주얼부터 상담 신청까지 38가지 섹션 배치를 디자인 시안으로 설계했고, 그중 일부를 조합해 A·B 메인 페이지로 구현했습니다. 아래는 실제 구현된 화면입니다. 섹션 구성 변경은 디자인·퍼블리싱 단계에서 진행하며, 별도의 홈페이지 빌더 기능은 포함되어 있지 않습니다.</p>
+        </div>
+        <div class="mod-grid">
+          <figure class="mod rv"><a href="./theme-A-studio-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/sec-about.jpg" width="1440" height="867" alt="A 스튜디오형 기관소개 섹션" loading="lazy" decoding="async"></div></div></a><figcaption class="cap">기관소개<small>TEMPLATE A</small></figcaption></figure>
+          <figure class="mod rv" style="--d:.08s"><a href="./theme-B-light-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/sec-stats.jpg" width="1440" height="899" alt="B 화이트형 교육성과 벤토 그리드 섹션" loading="lazy" decoding="async"></div></div></a><figcaption class="cap">교육성과<small>TEMPLATE B</small></figcaption></figure>
+          <figure class="mod rv" style="--d:.16s"><a href="./theme-A-studio-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/sec-career.jpg" width="1440" height="900" alt="A 스튜디오형 취업지원 섹션" loading="lazy" decoding="async"></div></div></a><figcaption class="cap">취업지원<small>TEMPLATE A</small></figcaption></figure>
+          <figure class="mod rv"><a href="./theme-B-light-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/sec-gallery.jpg" width="1440" height="830" alt="B 화이트형 갤러리 슬라이더 섹션" loading="lazy" decoding="async"></div></div></a><figcaption class="cap">갤러리 · 포트폴리오<small>TEMPLATE B</small></figcaption></figure>
+          <figure class="mod rv" style="--d:.08s"><a href="./theme-B-light-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/sec-board.jpg" width="1440" height="899" alt="B 화이트형 수강후기와 공지사항·FAQ 섹션" loading="lazy" decoding="async"></div></div></a><figcaption class="cap">수강후기 · 공지사항 · FAQ<small>TEMPLATE B</small></figcaption></figure>
+          <figure class="mod rv" style="--d:.16s"><a href="./theme-B-light-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/sec-consult.jpg" width="1440" height="900" alt="B 화이트형 상담 신청 섹션 (시연용 폼)" loading="lazy" decoding="async"></div></div></a><figcaption class="cap">상담 신청 (시연용 폼)<small>TEMPLATE B</small></figcaption></figure>
+        </div>
+        <ul class="tags" aria-label="A·B 홈페이지에 구현된 대표 섹션 유형">
+          <li style="color:var(--mute)">A·B 구현 섹션 유형 —</li>
+          <li class="on">메인 비주얼</li><li class="on">교육과정 목록</li><li class="on">빠른 메뉴</li><li class="on">기관소개</li><li class="on">교육성과</li>
+          <li class="on">취업지원</li><li class="on">갤러리 및 포트폴리오</li><li class="on">수강후기</li><li class="on">공지사항 및 FAQ</li><li class="on">상담 신청</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 DESIGN EXPERIENCE -->
+<section id="experience" aria-labelledby="t-exp">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <p class="lab rv"><b>05</b> Design Experience</p>
+        <h2 id="t-exp" class="rv" style="--d:.08s">정적인 화면을 넘어,<br>움직이는 브랜드 경험</h2>
+      </div>
+      <p class="rv" style="--d:.14s">아래 모션은 모두 두 홈페이지에 실제 구현되어 있습니다. 화면을 눌러 직접 확인해 보세요.</p>
+    </div>
+
+    <div class="exp-grid">
+      <div class="ex w12 rv">
+        <div class="vids">
+          <div class="vid" data-vid>
+            <img src="./리소스모음/video/hero_A_poster.jpg" alt="A 스튜디오형 메인 영상 첫 장면" loading="lazy" decoding="async">
+            <span class="tg">TEMPLATE A · hero_A.mp4</span>
+            <button type="button" class="no-js-hide" data-src="./리소스모음/video/hero_A.mp4" aria-label="A 메인 영상 재생"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>PLAY</button>
+          </div>
+          <div class="vid" data-vid>
+            <img src="./리소스모음/video/hero_B_poster.jpg" alt="B 화이트형 메인 영상 첫 장면" loading="lazy" decoding="async">
+            <span class="tg">TEMPLATE B · hero_B.mp4</span>
+            <button type="button" class="no-js-hide" data-src="./리소스모음/video/hero_B.mp4" aria-label="B 메인 영상 재생"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>PLAY</button>
+          </div>
+        </div>
+        <h4><b>01</b>Cinematic Hero Video</h4>
+        <p>건축 설계 실습부터 완성된 건축 공간까지 이어지는 AI 기반 메인 영상. 다크형은 전체 화면으로, 화이트형은 카드 안에서 재생된 뒤 스크롤에 따라 확장됩니다.</p>
+      </div>
+
+      <div class="ex w7 rv">
+        <a class="go" href="./theme-B-light-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/exp-immersive.jpg" width="1440" height="900" alt="B 화이트형 메인 영상이 화면 전체로 확대되고 '공간을 설계하고 미래를 짓다' 문구가 나타난 상태" loading="lazy" decoding="async"></div></div></a>
+        <h4><b>02</b>Immersive Scroll</h4>
+        <p>메인 영상이 스크롤에 따라 전체 화면으로 확대되고, 브랜드 메시지가 등장한 뒤 다시 축소됩니다.</p>
+        <a class="lk" href="./theme-B-light-final.html" target="_blank" rel="noopener">LIVE · B <span class="arw">↗</span></a>
+      </div>
+      <div class="ex w5 rv" style="--d:.1s">
+        <a class="go" href="./theme-A-studio-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/exp-marquee.jpg" width="896" height="560" alt="A 스튜디오형의 'Drawing · BIM Modeling · Interior' 영문 무한 타이포그래피 띠" loading="lazy" decoding="async"></div></div></a>
+        <h4><b>03</b>Motion Typography</h4>
+        <p>다크형의 영문 키워드가 끊김 없이 흐르는 무한 타이포그래피. 일시정지 버튼을 제공합니다.</p>
+        <a class="lk" href="./theme-A-studio-final.html" target="_blank" rel="noopener">LIVE · A <span class="arw">↗</span></a>
+      </div>
+
+      <div class="ex rv">
+        <a class="go" href="./theme-B-light-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/exp-reveal.jpg" width="1440" height="900" alt="B 화이트형 교육과정 카드 섹션" loading="lazy" decoding="async"></div></div></a>
+        <h4><b>04</b>Scroll Reveal</h4>
+        <p>섹션 제목, 이미지, 과정 리스트와 카드가 스크롤에 맞춰 순차적으로 등장합니다.</p>
+      </div>
+      <div class="ex rv" style="--d:.1s">
+        <a class="go" href="./theme-B-light-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot contain"><img src="./assets/showcase/exp-micro.jpg" width="960" height="600" alt="B 화이트형 빠른 메뉴에서 '온라인 접수' 아이콘에 마우스를 올린 상태" loading="lazy" decoding="async"></div></div></a>
+        <h4><b>05</b>Micro Interaction</h4>
+        <p>빠른 메뉴 아이콘, 버튼, 과정 카드, 갤러리에 적용된 절제된 호버 반응.</p>
+      </div>
+      <div class="ex rv" style="--d:.2s">
+        <a class="go" href="./theme-A-studio-final.html" target="_blank" rel="noopener"><div class="frame"><div class="shot"><img src="./assets/showcase/exp-carousel.jpg" width="1440" height="756" alt="A 스튜디오형 수강후기 자동 슬라이더" loading="lazy" decoding="async"></div></div></a>
+        <h4><b>06</b>Infinite Carousel</h4>
+        <p>수강후기와 갤러리가 자동으로 넘어가며, 일시정지·이전·다음 조작을 지원합니다.</p>
+      </div>
+    </div>
+
+    <div class="exp-cta rv">
+      <p>모든 모션은 실제 홈페이지에서 가장 잘 보입니다.</p>
+      <div>
+        <a class="btn-o" href="./theme-A-studio-final.html" target="_blank" rel="noopener">LIVE PREVIEW · A STUDIO <span class="arw">↗</span></a>
+        <a class="btn-o" href="./theme-B-light-final.html" target="_blank" rel="noopener">LIVE PREVIEW · B LIGHT <span class="arw">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 RESPONSIVE DESIGN -->
+<section id="responsive" aria-labelledby="t-rsp">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <p class="lab rv"><b>06</b> Responsive Design</p>
+        <h2 id="t-rsp" class="rv" style="--d:.08s">어떤 화면에서도<br>일관된 교육 경험</h2>
+      </div>
+      <p class="rv" style="--d:.14s">PC와 모바일 모두에서 교육과정과 상담 정보를 쉽게 찾을 수 있도록 각 화면 크기에 맞춰 구성했습니다.</p>
+    </div>
+
+    <div class="rtabs" role="tablist" aria-label="템플릿 선택">
+      <button type="button" role="tab" id="tab-a" aria-controls="rs-a" aria-selected="true">A — STUDIO</button>
+      <button type="button" role="tab" id="tab-b" aria-controls="rs-b" aria-selected="false" tabindex="-1">B — LIGHT</button>
+    </div>
+
+    <div class="rset rv" id="rs-a" role="tabpanel" aria-labelledby="tab-a">
+      <figure class="pc">
+        <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>PC · 1440</em></div><div class="shot"><img src="./assets/showcase/preview-A.png" width="2160" height="1350" alt="A 스튜디오형 PC 메인 화면" loading="lazy" decoding="async"></div></div>
+        <figcaption class="cap">PC 메인<small>TEMPLATE A</small></figcaption>
+      </figure>
+      <div>
+        <div class="phones">
+          <figure><div class="phone"><img src="./assets/showcase/mobile-A-main.png" width="780" height="1688" alt="A 스튜디오형 모바일 메인 화면과 하단 상담 버튼" loading="lazy" decoding="async"></div><figcaption class="cap">모바일 메인 · 하단 상담</figcaption></figure>
+          <figure><div class="phone"><img src="./assets/showcase/mobile-A-menu.png" width="780" height="1688" alt="A 스튜디오형 모바일 메뉴 펼침 화면" loading="lazy" decoding="async"></div><figcaption class="cap">메뉴 펼침</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="rset rv" id="rs-b" role="tabpanel" aria-labelledby="tab-b">
+      <figure class="pc">
+        <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>PC · 1440</em></div><div class="shot"><img src="./assets/showcase/preview-B.png" width="2160" height="1350" alt="B 화이트형 PC 메인 화면" loading="lazy" decoding="async"></div></div>
+        <figcaption class="cap">PC 메인<small>TEMPLATE B</small></figcaption>
+      </figure>
+      <div>
+        <div class="phones">
+          <figure><div class="phone"><img src="./assets/showcase/mobile-B-main.png" width="780" height="1688" alt="B 화이트형 모바일 메인 화면과 하단 상담 버튼" loading="lazy" decoding="async"></div><figcaption class="cap">모바일 메인 · 하단 상담</figcaption></figure>
+          <figure><div class="phone"><img src="./assets/showcase/mobile-B-menu.png" width="780" height="1688" alt="B 화이트형 모바일 메뉴 펼침 화면" loading="lazy" decoding="async"></div><figcaption class="cap">메뉴 펼침</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <ul class="checks">
+      <li class="rv"><b>01</b>PC 메인 화면</li>
+      <li class="rv" style="--d:.08s"><b>02</b>모바일 메인 화면</li>
+      <li class="rv" style="--d:.16s"><b>03</b>모바일 메뉴 펼침</li>
+      <li class="rv" style="--d:.24s"><b>04</b>하단 고정 상담 버튼</li>
+      <li class="rv" style="--d:.32s"><b>05</b>교육과정·주요 정보 가독성</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<!-- 07 FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <p class="logo">ONADN</p>
+        <ul>
+          <li>LMS WEBSITE DESIGN COLLECTION</li>
+          <li>Architecture &amp; Vocational Education</li>
+          <li>2026 DESIGN SHOWCASE</li>
+        </ul>
+      </div>
+      <div class="ft-links">
+        <a href="./theme-A-studio-final.html" target="_blank" rel="noopener">Template A — STUDIO <span class="arw">↗</span></a>
+        <a href="./theme-B-light-final.html" target="_blank" rel="noopener">Template B — LIGHT <span class="arw">↗</span></a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+    <p class="disc">본 홈페이지는 직업훈련기관용 홈페이지 디자인 방향을 검토하기 위해 제작된 시연용 템플릿입니다. 화면에 포함된 기관명, 교육성과, 수강후기, 교육과정 정보 및 AI 생성 이미지는 디자인 시연을 위한 예시입니다.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // header border
+  var hd=document.querySelector('.hd');
+  function onScroll(){hd.classList.toggle('on',window.scrollY>8)}
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+
+  // count-up
+  function countUp(el){
+    var to=+el.getAttribute('data-count'), pad=+(el.getAttribute('data-pad')||0);
+    function fmt(n){var s=String(n);while(s.length<pad)s='0'+s;return s}
+    if(reduce){el.textContent=fmt(to);return}
+    var t0=null, dur=1100;
+    el.style.minWidth=el.offsetWidth+'px';
+    function step(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/dur); var e=1-Math.pow(1-p,3);
+      el.textContent=fmt(Math.round(to*e)); if(p<1)requestAnimationFrame(step); }
+    el.textContent=fmt(0); requestAnimationFrame(step);
+  }
+
+  // reveal
+  var targets=[].slice.call(document.querySelectorAll('.rv, .bars'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el=e.target; el.classList.add('in'); io.unobserve(el);
+        [].forEach.call(el.querySelectorAll('[data-count]'),countUp);
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:0.12});
+    targets.forEach(function(el){io.observe(el)});
+  } else {
+    targets.forEach(function(el){el.classList.add('in')});
+  }
+
+  // theme color preview
+  var sw=document.querySelectorAll('.sw button'), imgs=document.querySelectorAll('.color-stage img');
+  [].forEach.call(sw,function(b){
+    b.addEventListener('click',function(){
+      var c=b.getAttribute('data-c');
+      [].forEach.call(sw,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      [].forEach.call(imgs,function(im){im.classList.toggle('cur',im.getAttribute('data-c')===c)});
+    });
+  });
+
+  // click-to-play hero videos (one at a time)
+  var vids=[];
+  [].forEach.call(document.querySelectorAll('[data-vid] button'),function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.parentNode, v=box.querySelector('video');
+      if(!v){
+        v=document.createElement('video');
+        v.muted=true; v.loop=true; v.playsInline=true; v.setAttribute('playsinline',''); v.setAttribute('muted','');
+        v.preload='auto'; v.poster=box.querySelector('img').getAttribute('src'); v.src=btn.getAttribute('data-src');
+        box.insertBefore(v,box.querySelector('.tg')); vids.push(v);
+      }
+      if(v.paused){
+        vids.forEach(function(o){ if(o!==v && !o.paused){ o.pause(); var ob=o.parentNode.querySelector('button'); ob.lastChild.nodeValue='PLAY'; ob.querySelector('path').setAttribute('d','M3 1.5v11l9-5.5z'); } });
+        var p=v.play(); if(p&&p.catch)p.catch(function(){});
+        btn.lastChild.nodeValue='PAUSE'; btn.querySelector('path').setAttribute('d','M3 1.5h3v11H3zM8 1.5h3v11H8z');
+      } else {
+        v.pause(); btn.lastChild.nodeValue='PLAY'; btn.querySelector('path').setAttribute('d','M3 1.5v11l9-5.5z');
+      }
+    });
+  });
+
+  // responsive tabs
+  var tabs=[].slice.call(document.querySelectorAll('.rtabs [role=tab]'));
+  function sel(t){
+    tabs.forEach(function(x){
+      var on=x===t, p=document.getElementById(x.getAttribute('aria-controls'));
+      x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1;
+      if(on){p.removeAttribute('hidden'); p.classList.add('in')} else p.setAttribute('hidden','');
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(t)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length]; sel(n); n.focus(); e.preventDefault();}
+    });
+  });
+  if(tabs.length) sel(tabs[0]);
+
+  window.__scReady=true;
+})();
+</script>
+</body>
+</html>
